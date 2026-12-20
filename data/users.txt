@@ -1,0 +1,13 @@
+MGR-001,Admin Overseer,admin123,Manager
+RES-IT-001,IT Support,respass,Resolver,IT
+RES-ACAD-001,Academic Support,respass,Resolver,Academic
+RES-ADMIN-001,Admin Support,respass,Resolver,Administrative
+RES-INFRA-001,Infrastructure Support,respass,Resolver,Infrastructure
+RES-LIB-001,Library Support,respass,Resolver,Library
+RES-GEN-001,General Support,respass,Resolver,General
+STU-001,Ali Student,pass123,Student,Computer Science,3
+STU-002,Sara Khan,pass123,Student,Software Engineering,5
+PROF-001,Dr. Ahmed,pass123,Professor,Computer Science,Associate Professor
+STF-001,John Staff,pass123,Staff,Admin Office
+STU-003,Mohammad Ali,pass123,Student,Computer Science,2
+RES-IT-002,Sadiq Hussain,respass,Resolver,IT
